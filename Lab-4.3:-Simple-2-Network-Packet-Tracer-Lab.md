@@ -1,5 +1,5 @@
 In this lab, we utilized the Cisco Packet Tracer application to build and observe a workstation operating two networks. No problems were encountered and no troubleshooting was required.
 
-* By left-clicking on a router and navigating to the CLI tab, you can use the command line to input IP addresses into the cables associated with each device. This method was a lot more effective when it came to configuring the connection between the router and the two switches.
-* In simulation mode, if you left-click on a device, navigate to the Desktop tab, and click on Web Browser, you can type in the IP address of the device that you would like to send packets to and it will initiate the traffic in the panel to the side of the workstation.
-* Routers can be turned on and off by left-clicking on them in the workstation, navigating to the Physical tab, and pressing the power button towards the right side of the router.
+* By left-clicking on a router and navigating to the **CLI** tab, you can use the command line to input IP addresses into the cables associated with each device. This method was a lot more effective when it came to configuring the connection between the router and the two switches.
+* In simulation mode, if you left-click on a device, navigate to the **Desktop** tab, and click on **Web Browser**, you can type in the IP address of the device that you would like to send packets to and it will initiate the traffic in the panel to the side of the workstation.
+* Routers can be turned on and off by left-clicking on them in the workstation, navigating to the **Physical** tab, and pressing the power button towards the right side of the router.
