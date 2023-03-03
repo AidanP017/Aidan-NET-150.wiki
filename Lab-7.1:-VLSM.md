@@ -1,0 +1,5 @@
+In this lab, we utilized the Cisco Packet Tracer application to create and modify a private network between North America and Mumbai systems. Once established, we were tasked with communicating across the network using PDU packets to ensure connection.
+
+* By typing **ip route**, then typing the IP address and subnet mask as well as the location for the next hop, you can establish a route for PDU packets via the CLI terminal from the router settings.
+
+In general, this was a relatively straightforward lab. All we were asked to do was create a private network, set up links and addresses, and run simple PDUs between devices to ensure connection. However, I experienced a lot of difficulty getting the PDU packets to send successfully. I was able to figure it out in the 6.2 lab, but with more devices to manage in this lab it made it more difficult to configure correctly. I think it has something to do with the connections between the routers because I can ping devices connected to the same switch with no issue, but there is an issue with sending the PDU packets across the routers to other devices that I have been having difficulties with identifying.
