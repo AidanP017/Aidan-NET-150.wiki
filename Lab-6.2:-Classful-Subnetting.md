@@ -1,0 +1,5 @@
+In this lab, we utilized the Cisco Packet Tracer application to create a network using six computers, three switches, and three routers and monitor their communication. We also started using serial cables and RIP to connect routers and map routes for PDU packets. Issues were encountered regarding sending PDU packets across routers to other computers, but this was eventually fixed by establishing appropriate routes using RIP and assigning IP addresses to the appropriate ports. Otherwise, no other problems were encountered.
+
+* Serial cables can be used to connect routers together, but they require clock rates and different IP addresses that need to be configured manually.
+* Static routes can be implemented within router settings to establish routes for PDU packets when they are sent across the network.
+* PDU packets can be sent by clicking on the **Add Simple PDU** icon and selecting the two devices that you would like to exchange the information between. You can then view this information by looking at the **PDU List Window** below the interface.
