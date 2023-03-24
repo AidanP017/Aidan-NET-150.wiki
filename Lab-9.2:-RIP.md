@@ -11,7 +11,7 @@ To configure RIPv2 on Cisco Packet Tracer, follow these steps:
 * Type **router rip**
 * Type **version 2**
 * Type the default gateway (network address) of the network connected to the router (ex. **network 192.168.30.0**)
-* Type the network address that is outbound from the other router that the first router is connected to (ex. **network 10.10.20.0**)
+* Type the network address that is outbound from the other router and going back to the first router (ex. **network 10.10.20.0**)
 * Type **exit** until you leave the command line interface
 
 **Note:** Whenever you want to display the IP route table in the interface, make sure you are not in **config** mode and just type **show ip route**.
