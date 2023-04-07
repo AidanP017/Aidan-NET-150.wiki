@@ -4,4 +4,4 @@ In this lab, we utilized the Cisco Packet Tracer application to implement VLANs 
 
 To create VLANs on a switch, click on the Switch and navigate to the **VLAN Database** in the **Config** tab. Then, assign a number and a name for the VLAN that is not one of the defaults and click **Add**. Once that is done, a VLAN can be assigned to an interface by clicking on an interface in the **Config** tab and selecting the VLAN from the drop-down menu.
 
-Note: An interface that is configured as an Access port will only have a single VLAN assigned to it, but an interface that is configured as a Trunk port will assign all of the VLANs that are available in the range. Trunk ports will automatically assign VLANs, but Access ports will have to have VLANs manually assigned by the user.
+**Note:** An interface that is configured as an Access port will only have a single VLAN assigned to it, but an interface that is configured as a Trunk port will assign all of the VLANs that are available in the range. Trunk ports will automatically assign VLANs, but Access ports will have to have VLANs manually assigned by the user.
