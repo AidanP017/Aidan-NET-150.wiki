@@ -10,3 +10,7 @@ Here, the network has a similar construction to that of Challenge 1 and both lap
 
 **Challenge 3**
 
+Here, the network is constructed with a router at the center with a switch connecting four PCs on the left side and a switch connecting one PC on the other side---which the other four PCs need to be able to ping. At first, I used the follow-the-path approach to observe the network traffic, however I found that was unrelated to the problem. Then I switched to using the divide-and-conquer approach to check---if any---the static and RIP routes, however I eventually realized that those would be irrelevant---particularly static routing since that requires more than one router to configure correctly. The last approach I switched to was the spot-the-differences approach where I quickly identified the problem. Of the two FastEthernet ports attached to the router, the configurations were reversed and needed to be switched. Once I did this, I was able to ping successfully from the PCs in the 10.10.10.0/24 network to the PCs in the 20.20.20.0/24 network.
+
+**Challenge 4**
+
