@@ -14,3 +14,7 @@ Here, the network is constructed with a router at the center with a switch conne
 
 **Challenge 4**
 
+The interface in this challenge is constructed with two networks, one of which contained a switch and two PCs and the other network contained a switch and one PC. In the middle of these networks were three routers used for connections. Off the bat, I used the spot-the-differences approach to check the static routes for all routers and each PC's IP configurations. I found that every PC shared the same network when there were meant to be two separate networks. After assigning a different network address to the right-side of the interface, as well as re-configuring the static routes and adjusting other port configurations accordingly, I was still unable to ping between both networks. My next idea was to switch to the divide-and-conquer approach and consider that the problem was either a result of static routing or RIP routing. I double-checked the static routes and they were all correct, so I reasoned that RIP routing likely needed to be configured for the routers. And once I did this, the networks were able to ping each other successfully.
+
+**Challenge 5**
+
