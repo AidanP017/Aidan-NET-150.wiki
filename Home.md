@@ -20,7 +20,7 @@ This wiki covers Network Fundamentals (NET-150). This course introduces the conc
 ## Wiki Index
 ### Week 1: Intro to Networking
 
-[Lab 1.1: Network Connectivity Testing](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-1.1:-Network-Connectivity-Testing)
+[Lab 1: Network Connectivity Testing](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-1:-Network-Connectivity-Testing)
 
 ### Week 2: Creating and Observing Local Area Networks (LANs)
 
@@ -44,21 +44,40 @@ This wiki covers Network Fundamentals (NET-150). This course introduces the conc
 
 ### Week 5: Routing
 
-[Lab 5.1: Routing Lab](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-5.1:-Routing-Lab)
+[Lab 5: Routing Lab](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-5:-Routing-Lab)
 
 ### Week 6: IP Addressing
 
-[Lab 6.2: Classful Subnetting](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-6.2:-Classful-Subnetting)
+[Lab 6: Classful Subnetting](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-6:-Classful-Subnetting)
 
 ### Week 7: Subnetting
 
-[Lab 7.1: VLSM](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-7.1:-VLSM)
+[Lab 7: VLSM](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-7:-VLSM)
 
 ### Week 8: Midterm
 No entries were required for this week.
 
 ### Week 9: Static Routing
 
-[Lab 9.2: RIP](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-9.2:-RIP)
+[Lab 9: RIP](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-9:-RIP)
 
-### Week 10: 
+### Week 10: Dynamic Routing
+
+[Lab 10.1: DHCP and DNS](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-10.1:-DHCP-and-DNS)
+
+[Lab 10.2: VLANs and Routing](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-10.2:-VLANs-and-Routing)
+
+### Week 11: Virtual LANs (VLANs)
+
+[Lab 11: VLANs](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-11:-VLANs)
+
+### Week 12: Wireless LANs (WLANs)
+
+[Lab 12: Building a WLAN](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-12:-Building-a-WLAN)
+
+### Week 13: Network Security
+No entries were required for this week.
+
+### Week 14: Network Troubleshooting
+
+[Lab 14: Network Troubleshooting](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-14:-Network-Troubleshooting)
