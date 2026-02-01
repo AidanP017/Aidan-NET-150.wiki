@@ -54,9 +54,6 @@ This wiki covers Network Fundamentals (NET-150). This course introduces the conc
 
 [Lab 7: VLSM](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-7:-VLSM)
 
-### Week 8: Midterm
-No entries were required for this week.
-
 ### Week 9: Static Routing
 
 [Lab 9: RIP](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-9:-RIP)
@@ -74,9 +71,6 @@ No entries were required for this week.
 ### Week 12: Wireless LANs (WLANs)
 
 [Lab 12: Building a WLAN](https://github.com/AidanP017/Aidan-NET-150/wiki/Lab-12:-Building-a-WLAN)
-
-### Week 13: Network Security
-No entries were required for this week.
 
 ### Week 14: Network Troubleshooting
 
